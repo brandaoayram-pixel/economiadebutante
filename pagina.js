@@ -44,20 +44,6 @@
     document.querySelector("#estado-oferta").hidden = true;
   }
 
-  const pagina = document.querySelector(".page-scroll");
-  const ofertaInicial = document.querySelector(".hero-offer");
-  const barraCompra = document.querySelector(".mobile-offer");
-  const telaMovel = window.matchMedia("(max-width: 767px)");
-
-  function atualizarBarra() {
-    barraCompra.hidden = !telaMovel.matches || ofertaInicial.getBoundingClientRect().bottom > 0;
-  }
-
-  pagina.addEventListener("scroll", atualizarBarra, { passive: true });
-  window.addEventListener("resize", atualizarBarra);
-  new ResizeObserver(atualizarBarra).observe(document.querySelector("#inicio"));
-  atualizarBarra();
-
   if (!("name" in HTMLDetailsElement.prototype)) {
     const perguntas = document.querySelectorAll(".faq-list details");
     perguntas.forEach((pergunta) => {
@@ -69,6 +55,91 @@
       });
     });
   }
+
+  const vitrine = document.querySelector("[data-marquee]");
+  if (vitrine) {
+    const janela = vitrine.querySelector(".marquee-window");
+    const faixa = vitrine.querySelector(".marquee-line");
+    const sequencia = vitrine.querySelector(".marquee-sequence");
+    const controles = vitrine.querySelector(".carousel-controls");
+    const pausa = controles.querySelector(".movement-toggle");
+    const rotulo = pausa.querySelector("[data-movement-label]");
+    const simbolo = pausa.querySelector("[aria-hidden]");
+    const reduzir = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let gesto = null;
+
+    function mover(pixels) {
+      const animacao = faixa.getAnimations()[0];
+      if (!animacao) {
+        janela.scrollBy({ left: pixels, behavior: "instant" });
+        return;
+      }
+      const duracao = animacao.effect.getTiming().duration;
+      const distancia = sequencia.getBoundingClientRect().width;
+      const tempo = ((animacao.currentTime ?? 0) + pixels * duracao / distancia) % duracao;
+      animacao.currentTime = (tempo + duracao) % duracao;
+    }
+
+    function moverCartao(direcao) {
+      const [primeiro, segundo] = sequencia.children;
+      const passo = segundo.getBoundingClientRect().left - primeiro.getBoundingClientRect().left;
+      mover(passo * direcao);
+    }
+
+    controles.querySelectorAll("[data-marquee-step]").forEach((botao) => {
+      botao.addEventListener("click", () => moverCartao(Number(botao.dataset.marqueeStep)));
+    });
+    pausa.addEventListener("click", () => {
+      const pausado = vitrine.classList.toggle("is-paused");
+      rotulo.textContent = pausado ? "Retomar vitrine" : "Pausar vitrine";
+      simbolo.textContent = pausado ? "▶" : "Ⅱ";
+    });
+    janela.addEventListener("keydown", (evento) => {
+      if (!["ArrowLeft", "ArrowRight"].includes(evento.key)) return;
+      evento.preventDefault();
+      moverCartao(evento.key === "ArrowRight" ? 1 : -1);
+    });
+
+    janela.addEventListener("dragstart", (evento) => evento.preventDefault());
+    janela.addEventListener("pointerdown", (evento) => {
+      if (reduzir.matches || !evento.isPrimary || evento.button !== 0) return;
+      gesto = { id: evento.pointerId, x: evento.clientX, inicioX: evento.clientX, inicioY: evento.clientY };
+      janela.setPointerCapture(evento.pointerId);
+    });
+    janela.addEventListener("pointermove", (evento) => {
+      if (evento.pointerId !== gesto?.id) return;
+      if (!vitrine.classList.contains("is-dragging")) {
+        const horizontal = Math.abs(evento.clientX - gesto.inicioX);
+        const vertical = Math.abs(evento.clientY - gesto.inicioY);
+        if (horizontal < 6 || horizontal < vertical) return;
+        vitrine.classList.add("is-dragging");
+      }
+      mover(gesto.x - evento.clientX);
+      gesto.x = evento.clientX;
+    });
+    janela.addEventListener("lostpointercapture", () => {
+      gesto = null;
+      vitrine.classList.remove("is-dragging");
+    });
+
+    reduzir.addEventListener("change", () => {
+      janela.scrollLeft = 0;
+    });
+    controles.hidden = false;
+  }
+
+
+  if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+    const aparicao = new IntersectionObserver((entradas) => {
+      entradas.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return;
+        target.classList.add("is-revealed");
+        aparicao.unobserve(target);
+      });
+    }, { threshold: .18 });
+    document.querySelectorAll("[data-reveal]").forEach((elemento) => aparicao.observe(elemento));
+  }
+
 
   document.querySelectorAll("[data-carousel]").forEach((galeria) => {
     const faixa = galeria.querySelector(".carousel-track");

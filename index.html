@@ -7,9 +7,9 @@
   <meta name="theme-color" content="#FFF9F5">
   <meta name="description" content="Planeje os 15 anos da sua filha com um kit digital para organizar orçamento, convidados e preparativos.">
   <title>Debutante Organizada | Planejamento para festas de 15 anos</title>
-  <link rel="stylesheet" href="estilos.css?v=9">
+  <link rel="stylesheet" href="estilos.css?v=14">
   <script src="configuracao.js?v=9" defer></script>
-  <script src="pagina.js?v=9" defer></script>
+  <script src="pagina.js?v=14" defer></script>
 </head>
 <body>
   <div class="page-scroll">
@@ -28,76 +28,135 @@
       <div class="wrap hero-grid">
         <div class="hero-text">
           <h1 id="titulo">Organize os <em>15 anos dos sonhos</em> da sua filha sem perder o controle do orçamento.</h1>
-          <p class="lead">O kit completo para controlar gastos, convidados, fornecedores e cada detalhe da festa.</p>
+          <p class="lead">Tenha em um único kit digital tudo o que você precisa para organizar os preparativos, acompanhar os gastos e planejar cada detalhe dessa data tão especial.</p>
         </div>
         <figure class="hero-figure">
-          <img src="imagens/mockup-abertura.jpg" width="780" height="520" fetchpriority="high" alt="Mockup do kit Debutante Organizada com exemplos de orçamento, convidados, tarefas, pagamentos e cronograma.">
+          <img src="imagens/mockup-premium.webp" width="1152" height="768" fetchpriority="high" alt="Apresentação ilustrativa do kit digital Debutante Organizada, com planner, orçamento, tarefas e cronograma.">
+          <figcaption>Apresentação ilustrativa do kit digital.</figcaption>
         </figure>
         <div class="hero-offer">
-          <p class="entry-price">Kit completo por apenas <strong>R$ 15,00</strong><span class="checkout-fee">Com a taxa da Cakto, R$ 15,99 à vista</span></p>
-          <div class="hero-action">
-            <a class="button" data-buy href="#planos">Quero meu kit completo <span aria-hidden="true">→</span></a>
-            <a class="button button-outline" href="#demonstracao">Ver os materiais</a>
-          </div>
+          <p class="entry-price"><strong>R$ 15,00</strong><span class="checkout-fee">R$ 0,99 de taxa da Cakto. Total à vista de R$ 15,99.</span></p>
+          <button type="button" class="button" data-buy disabled aria-describedby="estado-oferta">Quero meu kit completo <span aria-hidden="true">→</span></button>
+          <p id="estado-oferta" class="offer-status">O checkout está temporariamente indisponível.</p>
         </div>
       </div>
     </section>
 
-    <section class="band band-rose showcase" id="demonstracao" aria-labelledby="previas-titulo">
+    <section class="band showcase" id="demonstracao" aria-labelledby="previas-titulo">
       <div class="wrap">
         <div class="section-heading">
           <h2 id="previas-titulo">Veja por dentro o <em>Debutante Organizada</em></h2>
-          <p>Prévias das páginas internas, com dados ilustrativos.</p>
+          <p>Conheça as páginas do kit e veja como elas ajudam nos preparativos.</p>
         </div>
-        <div class="carousel inside-carousel" data-carousel>
-          <div class="carousel-track" id="paginas-internas" tabindex="0" role="region" aria-label="páginas internas do kit">
+        <div class="carousel inside-carousel" data-marquee>
+          <p class="sr-only" id="ajuda-paginas-internas">Use as setas para ver os materiais. Quando a vitrine estiver em movimento, você pode pausá-la nos controles abaixo.</p>
+          <div class="marquee-window" id="paginas-internas" tabindex="0" role="region" aria-label="Páginas internas do kit" aria-describedby="ajuda-paginas-internas">
+            <div class="marquee-line">
+              <div class="marquee-sequence">
             <article class="material">
-                <figure class="material-visual art-rose" role="img" aria-label="Exemplo de orçamento de cinco mil reais com saldo de quinhentos reais.">
-                  <div class="document document-sheet"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">Orçamento da festa</b><div class="doc-metric"><span>Total estimado</span><strong>R$ 4.500</strong></div><table><thead><tr><th scope="col">Categoria</th><th scope="col">Previsto</th></tr></thead><tbody><tr><td>Buffet</td><td>R$ 2.750</td></tr><tr><td>Espaço</td><td>R$ 1.100</td></tr><tr><td>Decoração</td><td>R$ 650</td></tr></tbody></table><div class="doc-summary"><span>Saldo restante</span><b>R$ 500</b></div></div>
-                </figure>
-                <div class="material-copy"><h3>Calculadora de orçamento</h3><p>Estime o custo da festa, o valor por convidado e o saldo disponível.</p></div>
-              </article>
+              <figure class="sheet-stage scene-budget"><img src="imagens/kit/04_orcamento.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Página Meu orçamento com limites, despesas por categoria e próximos pagamentos."></figure>
+              <div class="material-copy"><h3>Meu orçamento</h3><p>Despesas por categoria, saldo e próximos pagamentos.</p></div>
+            </article>
             <article class="material">
-                <figure class="material-visual art-cream" role="img" aria-label="Página de prioridades com data, paleta e estilo escolhidos para a festa.">
-                  <div class="document document-paper"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">Meu planner</b><ul class="doc-lines"><li><span>Data</span><b>12 de setembro</b></li><li><span>Paleta</span><b>Rosé e creme</b></li><li><span>Estilo</span><b>Jardim iluminado</b></li><li><span>Prioridade</span><b>Escolher o espaço</b></li></ul><div class="doc-notes">Ideias para a festa</div></div>
-                </figure>
-                <div class="material-copy"><h3>Planner da debutante</h3><p>Reúna as ideias e combine as prioridades da festa.</p></div>
-              </article>
+              <figure class="sheet-stage scene-planning"><img src="imagens/kit/05_planejamento.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Meu planejamento."></figure>
+              <div class="material-copy"><h3>Meu planejamento</h3><p>Prioridades e decisões para organizar os preparativos.</p></div>
+            </article>
             <article class="material">
-                <figure class="material-visual art-pink" role="img" aria-label="Lista com a data já definida e tarefas de contratação e convite pendentes.">
-                  <div class="document document-paper"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">Lista de tarefas</b><ul class="doc-lines"><li><span>✓</span><b>Definir a data</b></li><li><span>□</span><b>Pedir três orçamentos</b></li><li><span>□</span><b>Visitar dois espaços</b></li><li><span>□</span><b>Confirmar fornecedores</b></li><li><span>□</span><b>Enviar os convites</b></li></ul><div class="doc-notes">Próximo passo</div></div>
-                </figure>
-                <div class="material-copy"><h3>Checklist da festa</h3><p>Acompanhe o que já foi feito e veja o próximo passo.</p></div>
-              </article>
+              <figure class="sheet-stage scene-timeline"><img src="imagens/kit/06_cronograma.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Cronograma da festa."></figure>
+              <div class="material-copy"><h3>Cronograma da festa</h3><p>Etapas e prazos em uma visão de conjunto.</p></div>
+            </article>
             <article class="material">
-                <figure class="material-visual art-cream" role="img" aria-label="Tabela de grupos, número de convidados e situação do convite.">
-                  <div class="document document-sheet"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">Lista de convidados</b><table><thead><tr><th scope="col">Grupo</th><th scope="col">Qtde.</th><th scope="col">Resposta</th></tr></thead><tbody><tr><td>Família</td><td>12</td><td>Confirmado</td></tr><tr><td>Amigas</td><td>8</td><td>A confirmar</td></tr><tr><td>Escola</td><td>15</td><td>Enviado</td></tr><tr><td>Vizinhos</td><td>5</td><td>Confirmado</td></tr></tbody></table><div class="doc-summary"><span>Confirmados</span><b>17</b></div></div>
-                </figure>
-                <div class="material-copy"><h3>Lista de convidados</h3><p>Controle os convites e acompanhe as confirmações.</p></div>
-              </article>
+              <figure class="sheet-stage scene-details"><img src="imagens/kit/01_dados_da_festa.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Dados da festa."></figure>
+              <div class="material-copy"><h3>Dados da festa</h3><p>As principais informações do evento em uma página.</p></div>
+            </article>
             <article class="material">
-                <figure class="material-visual art-pink" role="img" aria-label="Planilha que mostra o pagamento do espaço e parcelas a vencer do buffet e do vestido.">
-                  <div class="document document-sheet"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">Pagamentos</b><table><thead><tr><th scope="col">Despesa</th><th scope="col">Parcela</th><th scope="col">Situação</th></tr></thead><tbody><tr><td>Espaço</td><td>R$ 900</td><td>Pago</td></tr><tr><td>Buffet</td><td>R$ 650</td><td>Dia 10</td></tr><tr><td>Vestido</td><td>R$ 380</td><td>Dia 15</td></tr><tr><td>Som</td><td>R$ 240</td><td>Dia 20</td></tr></tbody></table><div class="doc-summary"><span>Próxima parcela</span><b>R$ 650</b></div></div>
-                </figure>
-                <div class="material-copy"><h3>Controle de pagamentos</h3><p>Confira as parcelas pagas e os próximos vencimentos.</p></div>
-              </article>
+              <figure class="sheet-stage scene-vendors"><img src="imagens/kit/03_fornecedores.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Meus fornecedores."></figure>
+              <div class="material-copy"><h3>Meus fornecedores</h3><p>Contatos e informações das contratações.</p></div>
+            </article>
             <article class="material">
-                <figure class="material-visual art-cream" role="img" aria-label="Cronograma que distribui a reserva do espaço, a prova do vestido e os convites ao longo dos meses.">
-                  <div class="document document-paper"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">Cronograma da festa</b><ul class="doc-lines"><li><span>Maio</span><b>Reservar o espaço</b></li><li><span>Junho</span><b>Provar o vestido</b></li><li><span>Julho</span><b>Fechar a decoração</b></li><li><span>Agosto</span><b>Enviar os convites</b></li></ul><div class="doc-notes">O que fazer nesta semana</div></div>
-                </figure>
-                <div class="material-copy"><h3>Cronograma detalhado</h3><p>Distribua as tarefas em etapas e acompanhe os prazos.</p></div>
-              </article>
+              <figure class="sheet-stage scene-checklist"><img src="imagens/kit/02_checklist_principal.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Lista de tarefas."></figure>
+              <div class="material-copy"><h3>Lista de tarefas</h3><p>Um checklist para acompanhar o que falta resolver.</p></div>
+            </article>
             <article class="material">
-                <figure class="material-visual art-rose" role="img" aria-label="Tabela de três propostas de buffet com valores e número de parcelas.">
-                  <div class="document document-sheet"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">Comparar propostas</b><table><thead><tr><th scope="col">Proposta</th><th scope="col">Total</th><th scope="col">Parcelas</th></tr></thead><tbody><tr><td>Buffet A</td><td>R$ 2.750</td><td>3×</td></tr><tr><td>Buffet B</td><td>R$ 2.900</td><td>4×</td></tr><tr><td>Buffet C</td><td>R$ 3.100</td><td>5×</td></tr></tbody></table><div class="doc-summary"><span>Critérios</span><b>Valor e serviço</b></div></div>
-                </figure>
-                <div class="material-copy"><h3>Comparador de fornecedores</h3><p>Compare valores, serviços e condições de pagamento.</p></div>
-              </article>
+              <figure class="sheet-stage scene-notes"><img src="imagens/kit/07_anotacoes_e_ideias.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Anotações e ideias."></figure>
+              <div class="material-copy"><h3>Anotações e ideias</h3><p>Um espaço para registrar inspirações e decisões.</p></div>
+            </article>
+              </div>
+              <div class="marquee-sequence marquee-duplicate" aria-hidden="true" inert>
+            <article class="material">
+              <figure class="sheet-stage scene-budget"><img src="imagens/kit/04_orcamento.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Página Meu orçamento com limites, despesas por categoria e próximos pagamentos."></figure>
+              <div class="material-copy"><h3>Meu orçamento</h3><p>Despesas por categoria, saldo e próximos pagamentos.</p></div>
+            </article>
+            <article class="material">
+              <figure class="sheet-stage scene-planning"><img src="imagens/kit/05_planejamento.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Meu planejamento."></figure>
+              <div class="material-copy"><h3>Meu planejamento</h3><p>Prioridades e decisões para organizar os preparativos.</p></div>
+            </article>
+            <article class="material">
+              <figure class="sheet-stage scene-timeline"><img src="imagens/kit/06_cronograma.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Cronograma da festa."></figure>
+              <div class="material-copy"><h3>Cronograma da festa</h3><p>Etapas e prazos em uma visão de conjunto.</p></div>
+            </article>
+            <article class="material">
+              <figure class="sheet-stage scene-details"><img src="imagens/kit/01_dados_da_festa.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Dados da festa."></figure>
+              <div class="material-copy"><h3>Dados da festa</h3><p>As principais informações do evento em uma página.</p></div>
+            </article>
+            <article class="material">
+              <figure class="sheet-stage scene-vendors"><img src="imagens/kit/03_fornecedores.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Meus fornecedores."></figure>
+              <div class="material-copy"><h3>Meus fornecedores</h3><p>Contatos e informações das contratações.</p></div>
+            </article>
+            <article class="material">
+              <figure class="sheet-stage scene-checklist"><img src="imagens/kit/02_checklist_principal.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Lista de tarefas."></figure>
+              <div class="material-copy"><h3>Lista de tarefas</h3><p>Um checklist para acompanhar o que falta resolver.</p></div>
+            </article>
+            <article class="material">
+              <figure class="sheet-stage scene-notes"><img src="imagens/kit/07_anotacoes_e_ideias.webp" width="960" height="1358" fetchpriority="low" decoding="async" alt="Prévia da página Anotações e ideias."></figure>
+              <div class="material-copy"><h3>Anotações e ideias</h3><p>Um espaço para registrar inspirações e decisões.</p></div>
+            </article>
+              </div>
+            </div>
           </div>
           <div class="carousel-controls" hidden>
-            <button type="button" data-step="-1" aria-controls="paginas-internas" aria-label="Anterior: páginas internas do kit">‹</button>
-            <span class="carousel-position" aria-live="off"></span>
-            <button type="button" data-step="1" aria-controls="paginas-internas" aria-label="Próximo: páginas internas do kit">›</button>
+            <button type="button" data-marquee-step="-1" aria-controls="paginas-internas" aria-label="Página anterior">‹</button>
+            <button type="button" class="movement-toggle" aria-controls="paginas-internas"><span aria-hidden="true">Ⅱ</span> <span data-movement-label>Pausar vitrine</span></button>
+            <button type="button" data-marquee-step="1" aria-controls="paginas-internas" aria-label="Próxima página">›</button>
+          </div>
+        </div>
+
+        <div class="finance-showcase" aria-labelledby="financas-titulo">
+          <div class="section-heading">
+            <h2 id="financas-titulo">Os detalhes do <em>seu orçamento</em></h2>
+            <p>Veja os campos reais do kit e exemplos de como preenchê-los.</p>
+          </div>
+          <div class="finance-grid">
+            <article class="finance-preview finance-budget" data-reveal>
+              <figure class="finance-scene">
+                <div class="finance-crop"><img src="imagens/kit/04_orcamento.webp" width="960" height="1358" loading="lazy" decoding="async" alt="Recorte de Meu orçamento com despesas por categoria e colunas Previsto, Contratado, Pago e A pagar."></div>
+              </figure>
+              <div class="finance-copy">
+                <h3>Despesas por categoria</h3>
+                <p>Compare o valor previsto com o contratado e acompanhe o que já foi pago.</p>
+                <p class="finance-example"><strong>Exemplo ilustrativo</strong> Em decoração, R$ 900 previstos, R$ 850 contratados e R$ 300 já pagos.</p>
+              </div>
+            </article>
+            <article class="finance-preview finance-payments" data-reveal>
+              <figure class="finance-scene">
+                <div class="finance-crop"><img src="imagens/kit/04_orcamento.webp" width="960" height="1358" loading="lazy" decoding="async" alt="Recorte de Próximos pagamentos com campos de despesa, vencimento, valor e pago."></div>
+              </figure>
+              <div class="finance-copy">
+                <h3>Próximos pagamentos</h3>
+                <p>Planeje os vencimentos e marque as despesas que já foram quitadas.</p>
+                <p class="finance-example"><strong>Exemplo ilustrativo</strong> Buffet, R$ 450 com vencimento em 10/09.</p>
+              </div>
+            </article>
+            <article class="finance-preview finance-vendors" data-reveal>
+              <figure class="finance-scene">
+                <div class="finance-crop"><img src="imagens/kit/03_fornecedores.webp" width="960" height="1358" loading="lazy" decoding="async" alt="Recorte de Meus fornecedores com colunas para serviço, fornecedor, telefone, orçamento e contratação fechada."></div>
+              </figure>
+              <div class="finance-copy">
+                <h3>Orçamentos de fornecedores</h3>
+                <p>Registre os valores das propostas junto com o contato e a situação da contratação.</p>
+                <p class="finance-example"><strong>Exemplo ilustrativo</strong> Fotografia e vídeo, proposta de R$ 1.200, em aberto.</p>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -111,20 +170,20 @@
         </div>
         <div class="carousel conversations-carousel" data-carousel>
           <div class="carousel-track" id="conversas-do-kit" tabindex="0" role="region" aria-label="Conversas sobre o uso do kit">
-            <a class="conversation-slide" href="imagens/conversas/conversa-1.jpg" aria-label="Ampliar conversa 1: Checklist da festa" data-topic="Checklist da festa">
-              <img class="conversation-image" src="imagens/conversas/conversa-1.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="A conversa mostra um checklist dos preparativos com algumas tarefas já marcadas.">
+            <a class="conversation-slide" href="imagens/conversas/conversa-1.webp" aria-label="Ampliar conversa 1: Checklist da festa" data-topic="Checklist da festa">
+              <img class="conversation-image" src="imagens/conversas/conversa-1.webp" width="900" height="1600" loading="lazy" decoding="async" alt="A conversa mostra um checklist dos preparativos com algumas tarefas já marcadas.">
             </a>
-            <a class="conversation-slide" href="imagens/conversas/conversa-2.jpg" aria-label="Ampliar conversa 2: Orçamento da festa" data-topic="Orçamento da festa">
-              <img class="conversation-image" src="imagens/conversas/conversa-2.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="A conversa mostra uma planilha usada para reunir os gastos e acompanhar o orçamento.">
+            <a class="conversation-slide" href="imagens/conversas/conversa-2.webp" aria-label="Ampliar conversa 2: Orçamento da festa" data-topic="Orçamento da festa">
+              <img class="conversation-image" src="imagens/conversas/conversa-2.webp" width="900" height="1600" loading="lazy" decoding="async" alt="A conversa mostra uma planilha usada para reunir os gastos e acompanhar o orçamento.">
             </a>
-            <a class="conversation-slide" href="imagens/conversas/conversa-3.jpg" aria-label="Ampliar conversa 3: Comparação de fornecedores" data-topic="Comparação de fornecedores">
-              <img class="conversation-image" src="imagens/conversas/conversa-3.jpg" width="1199" height="1312" loading="lazy" decoding="async" alt="A conversa mostra uma tabela de fornecedores com preços e o andamento de cada contratação.">
+            <a class="conversation-slide" href="imagens/conversas/conversa-3.webp" aria-label="Ampliar conversa 3: Comparação de fornecedores" data-topic="Comparação de fornecedores">
+              <img class="conversation-image" src="imagens/conversas/conversa-3.webp" width="1199" height="1312" loading="lazy" decoding="async" alt="A conversa mostra uma tabela de fornecedores com preços e o andamento de cada contratação.">
             </a>
-            <a class="conversation-slide" href="imagens/conversas/conversa-4.jpg" aria-label="Ampliar conversa 4: Lista de convidados" data-topic="Lista de convidados">
-              <img class="conversation-image" src="imagens/conversas/conversa-4.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="A conversa mostra uma lista que separa convidados confirmados das pessoas que ainda precisam responder.">
+            <a class="conversation-slide" href="imagens/conversas/conversa-4.webp" aria-label="Ampliar conversa 4: Lista de convidados" data-topic="Lista de convidados">
+              <img class="conversation-image" src="imagens/conversas/conversa-4.webp" width="900" height="1600" loading="lazy" decoding="async" alt="A conversa mostra uma lista que separa convidados confirmados das pessoas que ainda precisam responder.">
             </a>
-            <a class="conversation-slide" href="imagens/conversas/conversa-5.jpg" aria-label="Ampliar conversa 5: Planner dos 15 anos" data-topic="Planner dos 15 anos">
-              <img class="conversation-image" src="imagens/conversas/conversa-5.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="A conversa mostra um planner com tarefas, prazos e o andamento dos preparativos.">
+            <a class="conversation-slide" href="imagens/conversas/conversa-5.webp" aria-label="Ampliar conversa 5: Planner dos 15 anos" data-topic="Planner dos 15 anos">
+              <img class="conversation-image" src="imagens/conversas/conversa-5.webp" width="900" height="1600" loading="lazy" decoding="async" alt="A conversa mostra um planner com tarefas, prazos e o andamento dos preparativos.">
             </a>
           </div>
           <div class="carousel-controls" hidden>
@@ -154,23 +213,19 @@
       </div>
     </section>
 
-    <section class="band band-rose" id="areas" aria-labelledby="areas-titulo">
-      <div class="wrap">
-        <div class="section-heading"><h2 id="areas-titulo">Todos os detalhes dos <em>15 anos</em> em um único kit</h2></div>
-        <div class="overview">
-          <figure class="overview-visual">
-            <picture>
-              <source media="(max-width: 650px)" srcset="imagens/festa-640.jpg">
-              <img src="imagens/festa.jpg" alt="Mãe e filha em uma festa de 15 anos" width="1152" height="768" loading="lazy" decoding="async">
-            </picture>
-          </figure>
-          <ul class="areas-grid">
-            <li class="area-card"><span class="area-icon" aria-hidden="true">∑</span><div><h3>Orçamento da festa</h3><p>Organize gastos previstos e realizados.</p></div></li>
-            <li class="area-card"><span class="area-icon" aria-hidden="true">⇄</span><div><h3>Fornecedores</h3><p>Compare valores, serviços e condições.</p></div></li>
-            <li class="area-card"><span class="area-icon" aria-hidden="true">◎</span><div><h3>Lista de convidados</h3><p>Acompanhe quem já confirmou.</p></div></li>
-            <li class="area-card"><span class="area-icon" aria-hidden="true">▤</span><div><h3>Pagamentos</h3><p>Controle parcelas e vencimentos.</p></div></li>
-            <li class="area-card"><span class="area-icon" aria-hidden="true">◷</span><div><h3>Preparativos</h3><p>Planeje prazos com o cronograma e o checklist.</p></div></li>
-            <li class="area-card"><span class="area-icon" aria-hidden="true">◇</span><div><h3>Cerimônia</h3><p>Organize os momentos do grande dia.</p></div></li>
+    <section class="band editorial" id="areas" aria-labelledby="areas-titulo">
+      <div class="wrap overview">
+        <figure class="editorial-visual"><img src="imagens/mae-e-filha.webp" width="1008" height="672" loading="lazy" decoding="async" alt="Mãe e filha escolhem tecidos para a festa com um planner aberto sobre a mesa."></figure>
+        <div class="overview-copy">
+          <h2 id="areas-titulo">Uma festa inesquecível começa com <em>um planejamento bem organizado.</em></h2>
+          <p>Entre escolher o vestido, contratar fornecedores, organizar os convidados e acompanhar os pagamentos, planejar uma festa de 15 anos pode se tornar uma tarefa cansativa.</p>
+          <p>A Debutante Organizada reúne esses preparativos em um único lugar, para que você acompanhe cada etapa com mais clareza, organização e tranquilidade.</p>
+          <ul class="editorial-benefits">
+            <li>Saiba o que precisa ser resolvido em cada etapa.</li>
+            <li>Acompanhe os gastos e pagamentos da festa.</li>
+            <li>Organize fornecedores, convidados e compromissos.</li>
+            <li>Tenha uma visão completa dos preparativos.</li>
+            <li>Aproveite melhor os momentos especiais com sua filha.</li>
           </ul>
         </div>
       </div>
@@ -178,83 +233,104 @@
 
     <section class="band band-cream" id="para-quem" aria-labelledby="publico-titulo">
       <div class="wrap">
-        <div class="section-heading"><h2 id="publico-titulo">Esse kit é <em>para você que...</em></h2></div>
-        <ul class="check-grid">
-          <li><span class="confirm-icon" aria-hidden="true">✓</span>Está organizando os 15 anos da sua filha.</li>
-          <li><span class="confirm-icon" aria-hidden="true">✓</span>Quer saber por onde começar.</li>
-          <li><span class="confirm-icon" aria-hidden="true">✓</span>Precisa controlar os gastos.</li>
-          <li><span class="confirm-icon" aria-hidden="true">✓</span>Quer centralizar convites e fornecedores.</li>
-        </ul>
+        <div class="section-heading"><h2 id="publico-titulo">Você quer realizar esse sonho, mas não quer <em>se perder no meio dos preparativos?</em></h2></div>
+        <div class="priorities">
+          <article class="priority priority-rose">
+            <div class="priority-visual"><span class="icon-medallion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18m-13 5h3m3 0h3"/></svg></span><img src="imagens/kit/04_orcamento.webp" width="960" height="1358" loading="lazy" decoding="async" alt=""></div>
+            <div class="priority-copy"><h3>Quero controlar os gastos</h3><p>Para quem deseja acompanhar o orçamento e evitar despesas inesperadas.</p></div>
+          </article>
+          <article class="priority priority-cream">
+            <div class="priority-visual"><span class="icon-medallion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h10l4 4v12H5zM15 4v5h4M8 12h6m-6 4h7"/></svg></span><img src="imagens/kit/05_planejamento.webp" width="960" height="1358" loading="lazy" decoding="async" alt=""></div>
+            <div class="priority-copy"><h3>Não sei por onde começar</h3><p>Para quem precisa de uma direção clara para organizar cada etapa da festa.</p></div>
+          </article>
+          <article class="priority priority-lavender">
+            <div class="priority-visual"><span class="icon-medallion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="m8 11 2 2 5-5m-7 9h8"/></svg></span><img src="imagens/kit/02_checklist_principal.webp" width="960" height="1358" loading="lazy" decoding="async" alt=""></div>
+            <div class="priority-copy"><h3>Tenho muitas coisas para resolver</h3><p>Para quem deseja reunir tarefas, fornecedores, convidados e pagamentos em um único lugar.</p></div>
+          </article>
+          <article class="priority priority-wine">
+            <div class="priority-visual"><span class="icon-medallion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 8.5c0 4.5-8.5 9.5-8.5 9.5S3.5 13 3.5 8.5A4 4 0 0 1 12 7a4 4 0 0 1 8.5 1.5Z"/></svg></span><img src="imagens/kit/07_anotacoes_e_ideias.webp" width="960" height="1358" loading="lazy" decoding="async" alt=""></div>
+            <div class="priority-copy"><h3>Quero aproveitar esse momento</h3><p>Para quem deseja participar dos preparativos com mais tranquilidade e organização.</p></div>
+          </article>
+        </div>
+        <p class="closing-line">Você não precisa organizar tudo de cabeça. Tenha um planejamento preparado para acompanhar cada etapa.</p>
       </div>
     </section>
 
-    <section class="band band-white" id="exclusivos" aria-labelledby="exclusivos-titulo">
+    <section class="band pillars-band" id="pilares" aria-labelledby="pilares-titulo">
       <div class="wrap">
-        <div class="section-heading">
-          <h2 id="exclusivos-titulo">Três materiais para <em>completar seu planejamento</em></h2>
-        </div>
-        <div class="extras-grid">
-          <article class="material">
-                <figure class="material-visual art-cream" role="img" aria-label="Exemplo de cálculo das quantidades de água, suco e doces para cinquenta convidados.">
-                  <div class="document document-sheet"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">Comidas e bebidas</b><div class="doc-metric"><span>Convidados</span><strong>50</strong></div><table><thead><tr><th scope="col">Item</th><th scope="col">Quantidade</th></tr></thead><tbody><tr><td>Água</td><td>24 L</td></tr><tr><td>Suco</td><td>18 L</td></tr><tr><td>Doces</td><td>200 un.</td></tr></tbody></table><div class="doc-summary"><span>Ajuste</span><b>Conforme o cardápio</b></div></div>
-                </figure>
-                <div class="material-copy"><h3>Calculadora de comidas e bebidas</h3><p>Estime quantidades com base no número de convidados.</p></div>
-              </article>
-          <article class="material">
-                <figure class="material-visual art-rose" role="img" aria-label="Roteiro com horários de recepção, entrada, valsa e parabéns.">
-                  <div class="document document-paper"><div class="doc-brand">Debutante Organizada</div><b class="doc-title">No dia da festa</b><ul class="doc-lines"><li><span>19h00</span><b>Recepção</b></li><li><span>20h00</span><b>Entrada</b></li><li><span>20h30</span><b>Valsa</b></li><li><span>21h30</span><b>Parabéns</b></li></ul><div class="doc-notes">Combinados com o cerimonial</div></div>
-                </figure>
-                <div class="material-copy"><h3>Roteiro da cerimônia</h3><p>Combine horários e a ordem dos momentos da celebração.</p></div>
-              </article>
-          <article class="material">
-                <figure class="material-visual art-pink" role="img" aria-label="Dois modelos ilustrativos de convite, um rosé e um vinho, com campos de nome, data e horário.">
-                  <div class="invite-pair"><div class="invite invite-rose"><span>Você está convidada</span><b>Meus 15 anos</b><small>12 de setembro · 19h</small></div><div class="invite invite-wine"><span>Uma noite especial</span><b>Meus 15 anos</b><small>12 de setembro · 19h</small></div></div>
-                </figure>
-                <div class="material-copy"><h3>Convites editáveis no Canva</h3><p>Personalize dois modelos com nome, data e local da festa.</p></div>
-              </article>
+        <div class="section-heading"><h2 id="pilares-titulo">Três pilares para manter <em>sua festa sob controle.</em></h2></div>
+        <div class="pillars">
+          <article class="pillar pillar-finance">
+            <figure class="pillar-scene" data-reveal>
+              <div class="pillar-notebook">
+                <div class="pillar-screen"><img src="imagens/kit/04_orcamento.webp" width="960" height="1358" loading="lazy" decoding="async" alt="Detalhe do limite total, do valor já pago e do saldo do orçamento."></div>
+              </div>
+            </figure>
+            <div class="pillar-copy"><h3>Controle financeiro</h3><p>Acompanhe o dinheiro destinado à festa, registre os gastos e saiba quais pagamentos ainda precisam ser realizados.</p></div>
+          </article>
+          <article class="pillar pillar-planning">
+            <figure class="pillar-scene" data-reveal>
+              <img class="pillar-timeline" src="imagens/kit/06_cronograma.webp" width="960" height="1358" loading="lazy" decoding="async" alt="Cronograma da festa.">
+              <img class="pillar-checklist" src="imagens/kit/02_checklist_principal.webp" width="960" height="1358" loading="lazy" decoding="async" alt="Lista de tarefas que complementa o cronograma.">
+            </figure>
+            <div class="pillar-copy"><h3>Organização dos preparativos</h3><p>Organize as etapas da festa, acompanhe os prazos e tenha clareza sobre o que precisa ser feito.</p></div>
+          </article>
+          <article class="pillar pillar-details">
+            <figure class="pillar-scene" data-reveal>
+              <img class="pillar-contacts" src="imagens/kit/03_fornecedores.webp" width="960" height="1358" loading="lazy" decoding="async" alt="Página com contatos e dados de fornecedores.">
+              <div class="pillar-phone"><img src="imagens/kit/01_dados_da_festa.webp" width="960" height="1358" loading="lazy" decoding="async" alt="Apresentação da ficha de dados da festa em uma moldura de celular."></div>
+            </figure>
+            <div class="pillar-copy"><h3>Gestão dos detalhes</h3><p>Reúna contatos, confirmações e informações importantes para não deixar os detalhes espalhados.</p></div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="band band-cream" id="acesso" aria-labelledby="acesso-titulo">
+    <section class="band access-band" id="acesso" aria-labelledby="acesso-titulo">
       <div class="wrap">
-        <div class="section-heading"><h2 id="acesso-titulo">Como funciona o <em>acesso ao kit?</em></h2></div>
-        <ol class="access-grid">
-          <li><span class="step-icon" aria-hidden="true">▤</span><h3>Realize sua compra.</h3></li>
-          <li><span class="step-icon" aria-hidden="true">↓</span><h3>Receba por e-mail o acesso aos materiais digitais.</h3></li>
-          <li><span class="step-icon" aria-hidden="true">✓</span><h3>Comece a organizar a festa.</h3></li>
+        <div class="section-heading"><h2 id="acesso-titulo">Seu planejamento começa em <em>três passos simples.</em></h2></div>
+        <ol class="access-path">
+          <li><span class="access-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18m-13 5h3m3 0h3"/></svg><b>01</b></span><div><h3>Realize sua compra</h3><p>Adquira o kit pelo checkout disponível na página.</p></div></li>
+          <li><span class="access-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><b>02</b></span><div><h3>Receba seu acesso por e-mail</h3><p>Após a confirmação do pagamento, receba as orientações de acesso aos materiais digitais.</p></div></li>
+          <li><span class="access-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg><b>03</b></span><div><h3>Comece a organizar</h3><p>Acesse seus materiais e inicie o planejamento da festa.</p></div></li>
         </ol>
       </div>
     </section>
 
-    <section class="band band-white" id="faq" aria-labelledby="faq-titulo">
-      <div class="wrap wrap-narrow">
-        <div class="section-heading"><h2 id="faq-titulo">Perguntas <em>frequentes</em></h2></div>
-        <div class="faq-list">
-          <details name="perguntas"><summary>Como vou receber o kit?</summary><p>Você recebe o acesso no e-mail que informou na compra, após a confirmação do pagamento.</p></details>
-          <details name="perguntas"><summary>O que vem no kit completo?</summary><p>Calculadora de orçamento, planner, checklist, lista de convidados, controle de pagamentos, comparador de fornecedores, cronograma, calculadora de comidas e bebidas, roteiro da cerimônia e dois convites editáveis no Canva.</p></details>
-          <details name="perguntas"><summary>Posso usar no celular?</summary><p>Os convites são editáveis no Canva. A compatibilidade dos demais arquivos será confirmada antes das vendas.</p></details>
-          <details name="perguntas"><summary>Como funciona o pagamento?</summary><p>O kit custa R$ 15,00. A Cakto cobra R$ 0,99 de taxa de serviço, totalizando R$ 15,99 no Pix ou no cartão à vista. As opções e os valores das parcelas aparecem na página de pagamento.</p></details>
-          <details name="perguntas"><summary>Posso imprimir os materiais?</summary><p>A impressão depende do formato de cada arquivo. Os materiais imprimíveis serão identificados na oferta.</p></details>
+    <section class="band full-offer" id="oferta" aria-labelledby="oferta-titulo">
+      <div class="wrap full-offer-grid">
+        <figure class="full-offer-art" data-reveal>
+          <img src="imagens/mockup-premium.webp" width="1152" height="768" loading="lazy" decoding="async" alt="Apresentação ilustrativa do kit Debutante Organizada.">
+          <figcaption>Apresentação ilustrativa do kit digital.</figcaption>
+        </figure>
+        <div class="full-offer-copy">
+          <h2 id="oferta-titulo"><em>Debutante Organizada</em> Kit completo</h2>
+          <ul class="editorial-benefits">
+            <li>Orçamento, despesas por categoria e próximos pagamentos.</li>
+            <li>Planejamento, lista de tarefas e cronograma da festa.</li>
+            <li>Dados da festa, fornecedores, convidados e anotações.</li>
+          </ul>
+          <p class="entry-price"><strong>R$ 15,00</strong><span class="checkout-fee">Pagamento único. R$ 0,99 de taxa da Cakto. Total à vista de R$ 15,99.</span></p>
+          <button type="button" class="button" data-buy disabled aria-describedby="estado-oferta">Quero meu kit completo <span aria-hidden="true">→</span></button>
+          <p class="offer-delivery">Acesso por e-mail após a confirmação do pagamento.</p>
         </div>
       </div>
     </section>
 
-    <section class="band band-rose" id="planos" aria-labelledby="oferta-titulo">
-      <div class="wrap">
-        <article class="offer-card" id="plano-completo">
-          <h2 id="oferta-titulo">Debutante Organizada <em>— Kit Completo</em></h2>
-          <p class="offer-price"><span>R$</span> 15,00</p>
-          <p class="payment-note">Compra única, sem mensalidades.<span class="checkout-fee">Com a taxa da Cakto, R$ 15,99 à vista</span></p>
-          <ul class="check-list">
-            <li>Orçamento, pagamentos e comparação de fornecedores</li>
-            <li>Planner, checklist, convidados e cronograma</li>
-            <li>Calculadora de comidas e bebidas e roteiro da cerimônia</li>
-            <li>Dois convites editáveis no Canva</li>
-          </ul>
-          <button type="button" class="button offer-button" data-buy aria-describedby="estado-oferta" disabled>Quero meu kit completo <span aria-hidden="true">→</span></button>
-          <p class="offer-status" id="estado-oferta">Compra em preparação.</p>
-        </article>
+    <section class="band faq-band" id="faq" aria-labelledby="faq-titulo">
+      <div class="wrap faq-layout">
+        <div class="section-heading"><h2 id="faq-titulo">Tudo o que você precisa saber <em>antes de começar.</em></h2></div>
+        <div class="faq-list">
+          <details name="perguntas"><summary>O que vou receber ao comprar a Debutante Organizada?</summary><p>Você recebe um kit digital com materiais para organizar orçamento, pagamentos, fornecedores, convidados, tarefas e cronograma. Os convites editáveis e o roteiro da cerimônia são complementos à parte.</p></details>
+          <details name="perguntas"><summary>Como receberei os materiais?</summary><p>As orientações de acesso são enviadas ao e-mail informado na compra, após a confirmação do pagamento.</p></details>
+          <details name="perguntas"><summary>Preciso ter experiência com organização de festas?</summary><p>O kit foi pensado para ajudar desde os primeiros preparativos. Use o planner e a lista de tarefas para decidir o que fazer agora e o que pode esperar.</p></details>
+          <details name="perguntas"><summary>Posso utilizar os materiais pelo celular?</summary><p>O kit contém PDFs e planilhas em formato Excel. A leitura e a edição pelo celular dependem do aplicativo utilizado.</p></details>
+          <details name="perguntas"><summary>Posso imprimir os planners?</summary><p>A possibilidade de impressão depende do formato do arquivo recebido. Confira o formato de cada material depois de acessar o kit.</p></details>
+          <details name="perguntas"><summary>O kit ajuda no controle dos gastos?</summary><p>Sim. A página de orçamento ajuda a registrar os valores previstos e pagos, acompanhar o saldo e anotar os próximos vencimentos.</p></details>
+          <details name="perguntas"><summary>Posso utilizar o kit mesmo que a festa ainda esteja distante?</summary><p>Sim. Você pode começar anotando ideias, pesquisando fornecedores e planejando os gastos antes de definir todos os detalhes.</p></details>
+          <details name="perguntas"><summary>O pagamento é único?</summary><p>Sim. O kit custa R$ 15,00 em pagamento único. A Cakto cobra R$ 0,99 de taxa de serviço, totalizando R$ 15,99 à vista.</p></details>
+          <details name="perguntas"><summary>O que faço caso não receba meu acesso?</summary><p>Confira se o pagamento foi confirmado, se o e-mail informado na compra está correto e se a mensagem caiu nas pastas de spam ou promoções. Se ainda não encontrar o acesso, consulte as opções de ajuda no comprovante da compra.</p></details>
+        </div>
       </div>
     </section>
   </main>
@@ -270,11 +346,5 @@
     </div>
   </footer>
   </div>
-  <aside class="mobile-offer" aria-label="Atalho para a compra" hidden>
-    <div class="wrap">
-      <p>Kit completo <strong>R$ 15,99</strong><span class="checkout-fee">À vista, com taxa</span></p>
-      <a class="button" data-buy href="#planos">Quero meu kit completo <span aria-hidden="true">→</span></a>
-    </div>
-  </aside>
 </body>
 </html>
